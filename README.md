@@ -1,6 +1,30 @@
-# Getting Started With Schematics
+# Shipshape Schematics
 
-This repository is a basic Schematic implementation that serves as a starting point to create and publish Schematics to NPM.
+A collection of Angular schematics to aid with Shipshape development.
+(Only a `component` one at present)
+
+### Running `component` schematic
+Build the code...
+```
+npm run build
+```
+
+Run the schematic...
+```
+$ schematics .:component --name Foo
+Debug mode enabled by default for local collections.
+    Component: {"name":"Foo","index":1}
+CREATE foo-smart.component.html (18 bytes)
+CREATE foo-smart.component.ts (263 bytes)
+CREATE foo.component.html (50 bytes)
+CREATE foo.component.scss (37 bytes)
+CREATE foo.component.spec.po.ts (288 bytes)
+CREATE foo.component.spec.ts (1160 bytes)
+CREATE foo.component.ts (258 bytes)
+CREATE foo.module.ts (267 bytes)
+CREATE foo.stories.ts (318 bytes)
+Dry run enabled by default in debug mode. No files written to disk.
+```
 
 ### Testing
 
