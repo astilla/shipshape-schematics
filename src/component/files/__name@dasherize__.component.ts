@@ -1,11 +1,11 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
-  selector: 'rl-bar',
-  templateUrl: './bar.component.html',
-  styleUrls: ['./bar.component.scss'],
+  selector: 'rl-<%= dasherize(name) %>',
+  templateUrl: './<%= dasherize(name) %>.component.html',
+  styleUrls: ['./<%= dasherize(name) %>.component.scss'],
 })
-export class BarComponent implements OnInit {
+export class <%= classify(name) %>Component implements OnInit {
   constructor() {}
 
   ngOnInit(): void {}

@@ -2,28 +2,28 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { describeComponent } from '®test-utils/jasmine-utils';
 
-import { BarComponent } from './bar.component';
-import { BarComponentPageObject } from './bar.component.spec.po';
-import { BarModule } from './bar.module';
+import { <%= classify(name) %>Component } from './<%= dasherize(name) %>.component';
+import { <%= classify(name) %>ComponentPageObject } from './<%= dasherize(name) %>.component.spec.po';
+import { <%= classify(name) %>Module } from './<%= dasherize(name) %>.module';
 
-type BarComponentSetup = {
-  component: BarComponent;
-  fixture: ComponentFixture<BarComponent>;
-  page: BarComponentPageObject;
+type <%= classify(name) %>ComponentSetup = {
+  component: <%= classify(name) %>Component;
+  fixture: ComponentFixture<<%= classify(name) %>Component>;
+  page: <%= classify(name) %>ComponentPageObject;
 };
 
-const setup = async (): Promise<BarComponentSetup> => {
+const setup = async (): Promise<<%= classify(name) %>ComponentSetup> => {
   const module = TestBed.configureTestingModule({
-    declarations: [BarComponent],
-    imports: [BarModule],
-    providers: [BarComponent],
+    declarations: [<%= classify(name) %>Component],
+    imports: [<%= classify(name) %>Module],
+    providers: [<%= classify(name) %>Component],
   });
 
   await module.compileComponents();
 
-  const fixture = TestBed.createComponent(BarComponent);
+  const fixture = TestBed.createComponent(<%= classify(name) %>Component);
   const component = fixture.componentInstance;
-  const page = new BarComponentPageObject(fixture.debugElement);
+  const page = new <%= classify(name) %>ComponentPageObject(fixture.debugElement);
 
   component.ngOnInit();
 
@@ -36,7 +36,7 @@ const setup = async (): Promise<BarComponentSetup> => {
   };
 };
 
-describeComponent('Bar', () => {
+describeComponent('<%= classify(name) %>', () => {
   describe('When...', () => {
     it('should create the component', async () => {
       const { page } = await setup();

@@ -1,11 +1,11 @@
 import { CommonModule } from '@angular/common';
 import { NgModule } from '@angular/core';
 
-import { BarComponent } from './bar.component';
+import { <%= classify(name) %>Component } from './<%= dasherize(name) %>.component';
 
 @NgModule({
   imports: [CommonModule],
-  declarations: [BarComponent],
-  exports: [BarComponent],
+  declarations: [<%= classify(name) %>Component],
+  exports: [<%= classify(name) %>Component],
 })
-export class BarModule {}
+export class <%= classify(name) %>Module {}

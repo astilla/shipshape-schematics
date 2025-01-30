@@ -1,13 +1,13 @@
 import { moduleMetadata, storiesOf } from '@storybook/angular';
 
-import { BarModule } from './bar.module';
+import { <%= classify(name) %>Module } from './<%= dasherize(name) %>.module';
 
-const template = `<rl-bar></rl-bar>`;
+const template = `<rl-<%= dasherize(name) %>></rl-<%= dasherize(name) %>>`;
 
-storiesOf('Bar', module)
+storiesOf('<%= classify(name) %>', module)
   .addDecorator(
     moduleMetadata({
-      imports: [BarModule],
+      imports: [<%= classify(name) %>Module],
     }),
   )
   .add('default view', () => ({

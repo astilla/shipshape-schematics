@@ -1,3 +1,3 @@
-.c-bar {
+.c-<%= dasherize(name) %> {
   border: dotted red 1px;
 }
