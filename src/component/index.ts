@@ -44,11 +44,10 @@ export default function (options: any): Rule {
     mergeWith(
       apply(url('./files'), [
         template({
-          // INDEX: options.index,
-          // name: options.name,
           ...strings,
           ...options,
         }),
+        // move(normalize(options.path as string))        
       ]),
     ),
   ]);

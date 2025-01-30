@@ -4,10 +4,6 @@
   "title": "Component",
   "type": "object",
   "properties": {
-    "index": {
-      "type": "number",
-      "default": 1
-    },
     "name": {
       "type": "string"
     }
