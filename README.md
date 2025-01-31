@@ -23,6 +23,9 @@ CREATE my-new-thing.module.ts (304 bytes)
 CREATE my-new-thing.stories.ts (366 bytes)
 ```   
 
+#### TODO
+* Currently this just dumps the files in the root directory.  I need to figure out how to create a directory in the right place and move the files into there.
+
 ### Development
 
 #### To make changes locally
