@@ -3,50 +3,37 @@
 A collection of Angular schematics to aid with Shipshape development.
 (Only a `component` one at present)
 
-### Running `component` schematic
-Build the code...
+### Usage inside Shipshape
+* Make sure you have the Angular CLI installed:
+  * `npm install -g @angular/cli@12` (moving to 13 soon)
+* Install the package as a dev dependency if not already installed:
+  * `npm install astilla/shipshape-schematics --save-dev`
+* Create yourself a smart/dumb component:
+  * `ng generate shipshape-schematics:component --name MyNewThing`
+  * ...will create these files:
 ```
-npm run build
-```
+CREATE my-new-thing-smart.component.html (35 bytes)
+CREATE my-new-thing-smart.component.ts (317 bytes)
+CREATE my-new-thing.component.html (66 bytes)
+CREATE my-new-thing.component.scss (46 bytes)
+CREATE my-new-thing.component.spec.po.ts (304 bytes)
+CREATE my-new-thing.component.spec.ts (1285 bytes)
+CREATE my-new-thing.component.ts (292 bytes)
+CREATE my-new-thing.module.ts (304 bytes)
+CREATE my-new-thing.stories.ts (366 bytes)
+```   
 
-Run the schematic...
-```
-$ schematics .:component --name Foo
-Debug mode enabled by default for local collections.
-    Component: {"name":"Foo","index":1}
-CREATE foo-smart.component.html (18 bytes)
-CREATE foo-smart.component.ts (263 bytes)
-CREATE foo.component.html (50 bytes)
-CREATE foo.component.scss (37 bytes)
-CREATE foo.component.spec.po.ts (288 bytes)
-CREATE foo.component.spec.ts (1160 bytes)
-CREATE foo.component.ts (258 bytes)
-CREATE foo.module.ts (267 bytes)
-CREATE foo.stories.ts (318 bytes)
-Dry run enabled by default in debug mode. No files written to disk.
-```
+### Development
 
-### Testing
+#### To make changes locally
+* Make changes...
+* `npm run build`
+* `schematics .:component --name MyNewThing`
+* Check the files created are correct
 
-To test locally, install `@angular-devkit/schematics-cli` globally and use the `schematics` command line tool. That tool acts the same as the `generate` command of the Angular CLI, but also has a debug mode.
-
-Check the documentation with
-
-```bash
-schematics --help
-```
-
-### Unit Testing
-
-`npm run test` will run the unit tests, using Jasmine as a runner and test framework.
-
-### Publishing
-
-To publish, simply do:
-
-```bash
-npm run build
-npm publish
-```
-
-That's it!
+#### To publish a new version
+* Make changes...
+* Remove `package-lock.json`
+* Update version in `package.json`
+* `npm run build`
+* `npm publish` (only owner can do this)
