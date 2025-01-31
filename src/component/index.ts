@@ -46,7 +46,7 @@ export default function (options: any): Rule {
         template({
           ...strings,
           ...options,
-        }),
+        })
         // move(normalize(options.path as string))        
       ]),
     ),
