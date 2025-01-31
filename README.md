@@ -35,5 +35,7 @@ CREATE my-new-thing.stories.ts (366 bytes)
 * Make changes...
 * Remove `package-lock.json`
 * Update version in `package.json`
+* Update `CHANGELOG.md`
+* Publish a release in GitHub
 * `npm run build`
 * `npm publish` (only owner can do this)
