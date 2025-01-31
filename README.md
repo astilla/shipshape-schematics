@@ -7,7 +7,7 @@ A collection of Angular schematics to aid with Shipshape development.
 * Make sure you have the Angular CLI installed:
   * `npm install -g @angular/cli@12` (moving to 13 soon)
 * Install the package as a dev dependency if not already installed:
-  * `npm install astilla/shipshape-schematics --save-dev`
+  * `npm install shipshape-schematics --save-dev`
 * Create yourself a smart/dumb component:
   * `ng generate shipshape-schematics:component --name MyNewThing`
   * ...will create these files:
