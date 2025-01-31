@@ -25,10 +25,10 @@ CREATE my-new-thing.stories.ts (366 bytes)
 
 ### Development
 
-#### To make changes locally
+#### To make changes & see working locally
 * Make changes...
 * `npm run build`
-* `schematics .:component --name MyNewThing`
+* `schematics .:component --name MyNewThing --debug=false`
 * Check the files created are correct
 
 #### To publish a new version
