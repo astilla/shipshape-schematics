@@ -25,6 +25,11 @@ CREATE my-new-thing.stories.ts (366 bytes)
 
 ### Development
 
+```
+npm install -g @angular/cli@12
+npm i -g @angular-devkit/schematics-cli@12
+```
+
 #### To make changes & see working locally
 * Make changes...
 * `npm run build`
