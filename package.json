@@ -1,6 +1,6 @@
 {
   "name": "shipshape-schematics",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Angular schematics for Shipshape",
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -12,14 +12,12 @@
   "author": "Andrew Bate",
   "license": "MIT",
   "schematics": "./src/collection.json",
-  "dependencies": {
-    "@angular-devkit/core": "^12.2.18",
-    "@angular-devkit/schematics": "^12.2.18",
-    "typescript": "~4.3.2"
-  },
   "devDependencies": {
-    "@types/node": "^12.11.1",
+    "@angular-devkit/core": "^13.3.11",
+    "@angular-devkit/schematics": "^13.3.11",
     "@types/jasmine": "~3.8.0",
-    "jasmine": "~3.8.0"
+    "@types/node": "^12.11.1",
+    "jasmine": "~3.8.0",
+    "typescript": "~4.3.2"
   }
 }
