@@ -5,7 +5,7 @@ A collection of Angular schematics to aid with Shipshape development.
 
 ### Usage inside Shipshape
 * Make sure you have the Angular CLI installed:
-  * `npm install -g @angular/cli@12` (moving to 13 soon)
+  * `npm install -g @angular/cli@13`
 * Install the package as a dev dependency if not already installed:
   * `npm install shipshape-schematics --save-dev`
 * Create yourself a smart/dumb component:
@@ -26,8 +26,8 @@ CREATE my-new-thing.stories.ts (366 bytes)
 ### Development
 
 ```
-npm install -g @angular/cli@12
-npm i -g @angular-devkit/schematics-cli@12
+npm install -g @angular/cli@13
+npm i -g @angular-devkit/schematics-cli@13
 ```
 
 #### To make changes & see working locally
