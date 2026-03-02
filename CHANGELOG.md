@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.0.8 (2026-03-02)
+* Update to Angular 14 packages
+
 ## 0.0.7 (2025-02-11)
 * Move generated files to current directory when created
 
