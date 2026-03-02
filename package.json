@@ -1,6 +1,6 @@
 {
   "name": "shipshape-schematics",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "Angular schematics for Shipshape",
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -13,8 +13,8 @@
   "license": "MIT",
   "schematics": "./src/collection.json",
   "devDependencies": {
-    "@angular-devkit/core": "^13.3.11",
-    "@angular-devkit/schematics": "^13.3.11",
+    "@angular-devkit/core": "^14.2",
+    "@angular-devkit/schematics": "^14.2",
     "@types/jasmine": "~3.8.0",
     "@types/node": "^12.11.1",
     "jasmine": "~3.8.0",
