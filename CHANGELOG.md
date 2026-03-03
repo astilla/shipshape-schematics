@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.9 (2026-03-03)
+* Don't generate a Storybook file
+* Create a module for the smart component separately from the dumb component
+* Update docs to reflect Angular 14 versions better
+
 ## 0.0.8 (2026-03-02)
 * Update to Angular 14 packages
 

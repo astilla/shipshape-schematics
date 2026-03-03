@@ -1,6 +1,6 @@
 {
   "name": "shipshape-schematics",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Angular schematics for Shipshape",
   "scripts": {
     "build": "tsc -p tsconfig.json",
